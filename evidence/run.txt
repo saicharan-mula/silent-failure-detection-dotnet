@@ -1,0 +1,22 @@
+Probe ServiceUnavailable, spans 801, errors 1, successful 800
+PASS: 800 HTTP 200, 800 non-error spans; separate 503 and error span observed
+0,http,0,0,500,300
+0,agreement,300,200,200,100
+0,quote,400,200,100,100
+0,policy,500,200,0,100
+3,http,0,0,500,300
+3,agreement,300,100,200,200
+3,quote,400,100,100,200
+3,policy,500,100,0,200
+5,http,0,0,500,300
+5,agreement,300,100,200,200
+5,quote,400,100,100,200
+5,policy,500,100,0,200
+9,http,0,0,500,300
+9,agreement,300,0,200,300
+9,quote,400,0,100,300
+9,policy,500,0,0,300
+10,http,0,0,500,300
+10,agreement,300,0,200,300
+10,quote,400,0,100,300
+10,policy,500,0,0,300

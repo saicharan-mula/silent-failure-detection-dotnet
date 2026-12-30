@@ -1,0 +1,14 @@
+digraph G {
+graph [bgcolor="white",pad=.25,ranksep=.38,nodesep=.38]
+node [shape=box,style="rounded,filled",fontname="DejaVu Sans",fontsize=14,color="#bad4e4",fillcolor="#eef5fb",fontcolor="#123352",margin=".21,.14"]
+edge [color="#517797",arrowsize=.72,penwidth=1.35]
+a [label="List price   $10.00",fillcolor="#123352",fontcolor="white"]
+b [label="Checkout 7   •   correct quote\n$9.00"]
+c [label="Checkout 8   •   incorrect quote\n$10.00"]
+d [label="Order and payment\n$10.00 each"]
+e [label="Order and payment\n$10.00 each"]
+f [label="Quote check catches drift\n$1.00 above quote",fillcolor="#09675e",fontcolor="white"]
+g [label="Only the policy check catches it\n$1.00 above eligible price",fillcolor="#fff3df",color="#dfab5a"]
+a -> b -> d -> f
+a -> c -> e -> g
+}

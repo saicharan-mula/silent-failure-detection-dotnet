@@ -1,0 +1,16 @@
+digraph G {
+graph [bgcolor="white",pad=.25,ranksep=.42,nodesep=.23]
+node [shape=box,style="rounded,filled",fontname="DejaVu Sans",fontsize=13,color="#bad4e4",fillcolor="#eef5fb",fontcolor="#123352",margin=".17,.13"]
+edge [color="#517797",arrowsize=.72,penwidth=1.35]
+a [label="POST /checkout   •   received",fillcolor="#123352",fontcolor="white"]
+b [label="Intent\nquoted cents"]
+c [label="/payments\ncaptured cents"]
+d [label="/orders\norder total"]
+e [label="/stock\nunits debited"]
+f [label="Reconcile by checkout ID at a chosen age",fillcolor="#09675e",fontcolor="white"]
+g [label="Price policy\n90% of list",fillcolor="#fff3df",color="#dfab5a"]
+a -> {b c d e}
+{b c d e}->f
+g -> f [style=dashed,color="#bd701d"]
+{rank=same; b c d e g}
+}
